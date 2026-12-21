@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep the required TanStack Start routing shell; author portfolio components and content in JSX/JavaScript with plain CSS for owner readability.
+- Keep portfolio content and future asset/link configuration in src/data/personalInfo.js; independent AI button remains informational until a real service is requested.
